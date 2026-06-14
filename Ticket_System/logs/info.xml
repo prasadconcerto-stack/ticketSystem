@@ -1,0 +1,265 @@
+{"@timestamp":"2026-06-12T16:54:43.1968699+05:30","level":"INFO","message":"HV000001: Hibernate Validator 9.1.0.Final"}
+{"@timestamp":"2026-06-12T16:54:43.6801926+05:30","level":"INFO","message":"Starting TicketSystemApplication using Java 17.0.10 with PID 14044 (C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System\\target\\classes started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T16:54:43.6899754+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T16:54:43.9627971+05:30","level":"INFO","message":"The Class-Path manifest attribute in C:\\Users\\prasad.malshetwar\\.m2\\repository\\com\\oracle\\database\\jdbc\\ojdbc11\\23.26.2.0.0\\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/prasad.malshetwar/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar"}
+{"@timestamp":"2026-06-12T16:54:43.9667093+05:30","level":"INFO","message":"Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable"}
+{"@timestamp":"2026-06-12T16:54:43.9667093+05:30","level":"INFO","message":"For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'"}
+{"@timestamp":"2026-06-12T16:54:47.2944718+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T16:54:47.4662603+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 118 ms. Found 2 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T16:54:49.4510211+05:30","level":"INFO","message":"Tomcat initialized with port 8080 (http)"}
+{"@timestamp":"2026-06-12T16:54:49.5717886+05:30","level":"INFO","message":"Initializing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T16:54:49.6176382+05:30","level":"INFO","message":"Starting service [Tomcat]"}
+{"@timestamp":"2026-06-12T16:54:49.6176382+05:30","level":"INFO","message":"Starting Servlet engine: [Apache Tomcat/11.0.22]"}
+{"@timestamp":"2026-06-12T16:54:49.9830464+05:30","level":"INFO","message":"Root WebApplicationContext: initialization completed in 6017 ms"}
+{"@timestamp":"2026-06-12T16:54:51.3107615+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T16:54:51.6051682+05:30","level":"INFO","message":"HHH000001: Hibernate ORM core version 7.4.1.Final"}
+{"@timestamp":"2026-06-12T16:54:53.2587079+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T16:54:53.4384385+05:30","level":"INFO","message":"HikariPool-1 - Starting..."}
+{"@timestamp":"2026-06-12T16:54:54.8271455+05:30","level":"INFO","message":"HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@28f24f15"}
+{"@timestamp":"2026-06-12T16:54:54.8505974+05:30","level":"INFO","message":"HikariPool-1 - Start completed."}
+{"@timestamp":"2026-06-12T16:54:55.6177054+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T16:54:55.6903655+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T16:54:55.7194777+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T16:54:57.8881205+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T16:54:58.4955768+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T16:54:58.8403702+05:30","level":"INFO","message":"Hibernate is in classpath; If applicable, HQL parser will be used."}
+{"@timestamp":"2026-06-12T16:55:01.0759846+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T16:55:04.4588544+05:30","level":"INFO","message":"Starting ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T16:55:04.7307951+05:30","level":"INFO","message":"Tomcat started on port 8080 (http) with context path '/'"}
+{"@timestamp":"2026-06-12T16:55:04.8759183+05:30","level":"INFO","message":"Started TicketSystemApplication in 25.202 seconds (process running for 26.593)"}
+{"@timestamp":"2026-06-12T17:04:17.9871356+05:30","level":"INFO","message":"Restarting due to 16 class path changes (0 additions, 14 deletions, 2 modifications)"}
+{"@timestamp":"2026-06-12T17:04:18.0001387+05:30","level":"INFO","message":"Commencing graceful shutdown. Waiting for active requests to complete"}
+{"@timestamp":"2026-06-12T17:04:18.0021379+05:30","level":"INFO","message":"Pausing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:18.7883231+05:30","level":"INFO","message":"Graceful shutdown complete"}
+{"@timestamp":"2026-06-12T17:04:18.7893231+05:30","level":"INFO","message":"Stopping ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:18.9213266+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:04:18.9283277+05:30","level":"INFO","message":"HikariPool-1 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:04:18.9523593+05:30","level":"INFO","message":"HikariPool-1 - Shutdown completed."}
+{"@timestamp":"2026-06-12T17:04:19.3343349+05:30","level":"INFO","message":"Starting TicketSystemApplication using Java 17.0.10 with PID 14044 (C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System\\target\\classes started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:04:19.3353352+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:04:19.5663416+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:04:19.5733384+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:04:19.9773566+05:30","level":"INFO","message":"Tomcat initialized with port 8080 (http)"}
+{"@timestamp":"2026-06-12T17:04:19.9783431+05:30","level":"INFO","message":"Initializing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:19.9843491+05:30","level":"INFO","message":"Starting service [Tomcat]"}
+{"@timestamp":"2026-06-12T17:04:19.9853467+05:30","level":"INFO","message":"Starting Servlet engine: [Apache Tomcat/11.0.22]"}
+{"@timestamp":"2026-06-12T17:04:20.0303435+05:30","level":"INFO","message":"Root WebApplicationContext: initialization completed in 691 ms"}
+{"@timestamp":"2026-06-12T17:04:20.2453555+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:04:20.2963551+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:04:20.29835+05:30","level":"INFO","message":"HikariPool-2 - Starting..."}
+{"@timestamp":"2026-06-12T17:04:20.5923547+05:30","level":"INFO","message":"HikariPool-2 - Added connection oracle.jdbc.driver.T4CConnection@2abb7e3e"}
+{"@timestamp":"2026-06-12T17:04:20.5923547+05:30","level":"INFO","message":"HikariPool-2 - Start completed."}
+{"@timestamp":"2026-06-12T17:04:20.5993579+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:04:20.6043534+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:04:20.6053536+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:04:20.6413544+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:04:20.8283568+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:04:20.8583633+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:04:20.9853679+05:30","level":"INFO","message":"Starting ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:21.1048882+05:30","level":"INFO","message":"Tomcat started on port 8080 (http) with context path '/'"}
+{"@timestamp":"2026-06-12T17:04:21.1078893+05:30","level":"INFO","message":"Started TicketSystemApplication in 1.823 seconds (process running for 582.815)"}
+{"@timestamp":"2026-06-12T17:04:21.1108885+05:30","level":"INFO","message":"Condition evaluation unchanged"}
+{"@timestamp":"2026-06-12T17:04:22.3813962+05:30","level":"INFO","message":"Restarting due to 3 class path changes (2 additions, 0 deletions, 1 modification)"}
+{"@timestamp":"2026-06-12T17:04:22.3834251+05:30","level":"INFO","message":"Commencing graceful shutdown. Waiting for active requests to complete"}
+{"@timestamp":"2026-06-12T17:04:22.3834251+05:30","level":"INFO","message":"Pausing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:22.4524265+05:30","level":"INFO","message":"Graceful shutdown complete"}
+{"@timestamp":"2026-06-12T17:04:22.4524265+05:30","level":"INFO","message":"Stopping ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:22.454395+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:04:22.4553935+05:30","level":"INFO","message":"HikariPool-2 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:04:22.4748404+05:30","level":"INFO","message":"HikariPool-2 - Shutdown completed."}
+{"@timestamp":"2026-06-12T17:04:22.5657814+05:30","level":"INFO","message":"Starting TicketSystemApplication using Java 17.0.10 with PID 14044 (C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System\\target\\classes started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:04:22.5667847+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:04:22.6867858+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:04:22.6888198+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:04:22.7613498+05:30","level":"INFO","message":"Tomcat initialized with port 8080 (http)"}
+{"@timestamp":"2026-06-12T17:04:22.7613498+05:30","level":"INFO","message":"Initializing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:22.7623502+05:30","level":"INFO","message":"Starting service [Tomcat]"}
+{"@timestamp":"2026-06-12T17:04:22.7623502+05:30","level":"INFO","message":"Starting Servlet engine: [Apache Tomcat/11.0.22]"}
+{"@timestamp":"2026-06-12T17:04:22.7863828+05:30","level":"INFO","message":"Root WebApplicationContext: initialization completed in 218 ms"}
+{"@timestamp":"2026-06-12T17:04:22.8113865+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:04:22.8433887+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:04:22.8443525+05:30","level":"INFO","message":"HikariPool-3 - Starting..."}
+{"@timestamp":"2026-06-12T17:04:22.9060126+05:30","level":"INFO","message":"HikariPool-3 - Added connection oracle.jdbc.driver.T4CConnection@6701a4fb"}
+{"@timestamp":"2026-06-12T17:04:22.9060126+05:30","level":"INFO","message":"HikariPool-3 - Start completed."}
+{"@timestamp":"2026-06-12T17:04:22.9120131+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:04:22.9190471+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:04:22.9200161+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:04:22.9493902+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:04:23.1358827+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:04:23.1708872+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:04:23.2510617+05:30","level":"INFO","message":"Starting ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:23.2590705+05:30","level":"INFO","message":"Tomcat started on port 8080 (http) with context path '/'"}
+{"@timestamp":"2026-06-12T17:04:23.2610718+05:30","level":"INFO","message":"Started TicketSystemApplication in 0.728 seconds (process running for 584.968)"}
+{"@timestamp":"2026-06-12T17:04:23.2630697+05:30","level":"INFO","message":"Condition evaluation unchanged"}
+{"@timestamp":"2026-06-12T17:04:58.4039131+05:30","level":"INFO","message":"Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)"}
+{"@timestamp":"2026-06-12T17:04:58.4069136+05:30","level":"INFO","message":"Commencing graceful shutdown. Waiting for active requests to complete"}
+{"@timestamp":"2026-06-12T17:04:58.4079128+05:30","level":"INFO","message":"Pausing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:58.502914+05:30","level":"INFO","message":"Graceful shutdown complete"}
+{"@timestamp":"2026-06-12T17:04:58.502914+05:30","level":"INFO","message":"Stopping ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:58.5069135+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:04:58.5089127+05:30","level":"INFO","message":"HikariPool-3 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:04:58.6029156+05:30","level":"INFO","message":"HikariPool-3 - Shutdown completed."}
+{"@timestamp":"2026-06-12T17:04:58.71592+05:30","level":"INFO","message":"Starting TicketSystemApplication using Java 17.0.10 with PID 14044 (C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System\\target\\classes started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:04:58.7199203+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:04:59.0819273+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:04:59.0909238+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:04:59.2099282+05:30","level":"INFO","message":"Tomcat initialized with port 8080 (http)"}
+{"@timestamp":"2026-06-12T17:04:59.2109298+05:30","level":"INFO","message":"Initializing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:59.2119307+05:30","level":"INFO","message":"Starting service [Tomcat]"}
+{"@timestamp":"2026-06-12T17:04:59.2119307+05:30","level":"INFO","message":"Starting Servlet engine: [Apache Tomcat/11.0.22]"}
+{"@timestamp":"2026-06-12T17:04:59.2529277+05:30","level":"INFO","message":"Root WebApplicationContext: initialization completed in 528 ms"}
+{"@timestamp":"2026-06-12T17:04:59.3269308+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:04:59.3689323+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:04:59.3709299+05:30","level":"INFO","message":"HikariPool-4 - Starting..."}
+{"@timestamp":"2026-06-12T17:04:59.433931+05:30","level":"INFO","message":"HikariPool-4 - Added connection oracle.jdbc.driver.T4CConnection@35908201"}
+{"@timestamp":"2026-06-12T17:04:59.433931+05:30","level":"INFO","message":"HikariPool-4 - Start completed."}
+{"@timestamp":"2026-06-12T17:04:59.4389276+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:04:59.4459282+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:04:59.4459282+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:04:59.4759291+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:04:59.6649321+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:04:59.6929334+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:04:59.7809372+05:30","level":"INFO","message":"Starting ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:04:59.800936+05:30","level":"INFO","message":"Tomcat started on port 8080 (http) with context path '/'"}
+{"@timestamp":"2026-06-12T17:04:59.8119375+05:30","level":"INFO","message":"Started TicketSystemApplication in 1.143 seconds (process running for 621.518)"}
+{"@timestamp":"2026-06-12T17:04:59.8149361+05:30","level":"INFO","message":"Condition evaluation unchanged"}
+{"@timestamp":"2026-06-12T17:05:59.6888802+05:30","level":"INFO","message":"Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)"}
+{"@timestamp":"2026-06-12T17:05:59.6908796+05:30","level":"INFO","message":"Commencing graceful shutdown. Waiting for active requests to complete"}
+{"@timestamp":"2026-06-12T17:05:59.6928782+05:30","level":"INFO","message":"Pausing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:05:59.7788814+05:30","level":"INFO","message":"Graceful shutdown complete"}
+{"@timestamp":"2026-06-12T17:05:59.7788814+05:30","level":"INFO","message":"Stopping ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:05:59.7808822+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:05:59.7818847+05:30","level":"INFO","message":"HikariPool-4 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:05:59.8048807+05:30","level":"INFO","message":"HikariPool-4 - Shutdown completed."}
+{"@timestamp":"2026-06-12T17:05:59.9108849+05:30","level":"INFO","message":"Starting TicketSystemApplication using Java 17.0.10 with PID 14044 (C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System\\target\\classes started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:05:59.9118835+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:06:00.1068879+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:06:00.1128873+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:06:00.2068872+05:30","level":"INFO","message":"Tomcat initialized with port 8080 (http)"}
+{"@timestamp":"2026-06-12T17:06:00.207889+05:30","level":"INFO","message":"Initializing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:06:00.207889+05:30","level":"INFO","message":"Starting service [Tomcat]"}
+{"@timestamp":"2026-06-12T17:06:00.2088896+05:30","level":"INFO","message":"Starting Servlet engine: [Apache Tomcat/11.0.22]"}
+{"@timestamp":"2026-06-12T17:06:00.23589+05:30","level":"INFO","message":"Root WebApplicationContext: initialization completed in 320 ms"}
+{"@timestamp":"2026-06-12T17:06:00.2698887+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:06:00.3068957+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:06:00.3088937+05:30","level":"INFO","message":"HikariPool-5 - Starting..."}
+{"@timestamp":"2026-06-12T17:06:00.3738924+05:30","level":"INFO","message":"HikariPool-5 - Added connection oracle.jdbc.driver.T4CConnection@6c75d05"}
+{"@timestamp":"2026-06-12T17:06:00.3748939+05:30","level":"INFO","message":"HikariPool-5 - Start completed."}
+{"@timestamp":"2026-06-12T17:06:00.3788935+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:06:00.3858905+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:06:00.3858905+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:06:00.4138938+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:06:00.6018949+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:06:00.6299011+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:06:00.7079024+05:30","level":"INFO","message":"Starting ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:06:00.7118986+05:30","level":"INFO","message":"Tomcat started on port 8080 (http) with context path '/'"}
+{"@timestamp":"2026-06-12T17:06:00.7178975+05:30","level":"INFO","message":"Started TicketSystemApplication in 0.851 seconds (process running for 682.423)"}
+{"@timestamp":"2026-06-12T17:06:00.7198983+05:30","level":"INFO","message":"Condition evaluation unchanged"}
+{"@timestamp":"2026-06-12T17:09:29.0502163+05:30","level":"INFO","message":"Restarting due to 4 class path changes (0 additions, 2 deletions, 2 modifications)"}
+{"@timestamp":"2026-06-12T17:09:29.0522138+05:30","level":"INFO","message":"Commencing graceful shutdown. Waiting for active requests to complete"}
+{"@timestamp":"2026-06-12T17:09:29.0582117+05:30","level":"INFO","message":"Pausing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:29.1952185+05:30","level":"INFO","message":"Graceful shutdown complete"}
+{"@timestamp":"2026-06-12T17:09:29.1962173+05:30","level":"INFO","message":"Stopping ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:29.198218+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:09:29.1992186+05:30","level":"INFO","message":"HikariPool-5 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:09:29.2392159+05:30","level":"INFO","message":"HikariPool-5 - Shutdown completed."}
+{"@timestamp":"2026-06-12T17:09:29.4132234+05:30","level":"INFO","message":"Starting TicketSystemApplication using Java 17.0.10 with PID 14044 (C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System\\target\\classes started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:09:29.4142223+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:09:29.7462305+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:09:29.7482396+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:09:29.9132293+05:30","level":"INFO","message":"Tomcat initialized with port 8080 (http)"}
+{"@timestamp":"2026-06-12T17:09:29.9132293+05:30","level":"INFO","message":"Initializing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:29.914229+05:30","level":"INFO","message":"Starting service [Tomcat]"}
+{"@timestamp":"2026-06-12T17:09:29.914229+05:30","level":"INFO","message":"Starting Servlet engine: [Apache Tomcat/11.0.22]"}
+{"@timestamp":"2026-06-12T17:09:29.9642337+05:30","level":"INFO","message":"Root WebApplicationContext: initialization completed in 547 ms"}
+{"@timestamp":"2026-06-12T17:09:30.007234+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:09:30.05023+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:09:30.0522294+05:30","level":"INFO","message":"HikariPool-6 - Starting..."}
+{"@timestamp":"2026-06-12T17:09:30.1732308+05:30","level":"INFO","message":"HikariPool-6 - Added connection oracle.jdbc.driver.T4CConnection@5720be4e"}
+{"@timestamp":"2026-06-12T17:09:30.1732308+05:30","level":"INFO","message":"HikariPool-6 - Start completed."}
+{"@timestamp":"2026-06-12T17:09:30.1882344+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:09:30.1992355+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:09:30.1992355+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:09:30.2262336+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:09:30.4392393+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:09:30.4682357+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:09:30.5632417+05:30","level":"INFO","message":"Starting ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:30.5682399+05:30","level":"INFO","message":"Tomcat started on port 8080 (http) with context path '/'"}
+{"@timestamp":"2026-06-12T17:09:30.5702522+05:30","level":"INFO","message":"Started TicketSystemApplication in 1.252 seconds (process running for 892.272)"}
+{"@timestamp":"2026-06-12T17:09:30.5722396+05:30","level":"INFO","message":"Condition evaluation unchanged"}
+{"@timestamp":"2026-06-12T17:09:33.3842887+05:30","level":"INFO","message":"Restarting due to 12 class path changes (12 additions, 0 deletions, 0 modifications)"}
+{"@timestamp":"2026-06-12T17:09:33.3862866+05:30","level":"INFO","message":"Commencing graceful shutdown. Waiting for active requests to complete"}
+{"@timestamp":"2026-06-12T17:09:33.3872854+05:30","level":"INFO","message":"Pausing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:33.4762902+05:30","level":"INFO","message":"Graceful shutdown complete"}
+{"@timestamp":"2026-06-12T17:09:33.477292+05:30","level":"INFO","message":"Stopping ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:33.478289+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:09:33.478289+05:30","level":"INFO","message":"HikariPool-6 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:09:33.5012906+05:30","level":"INFO","message":"HikariPool-6 - Shutdown completed."}
+{"@timestamp":"2026-06-12T17:09:33.6102956+05:30","level":"INFO","message":"Starting TicketSystemApplication using Java 17.0.10 with PID 14044 (C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System\\target\\classes started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:09:33.6112923+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:09:34.1993023+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:09:34.2173026+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 15 ms. Found 2 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:09:34.3383061+05:30","level":"INFO","message":"Tomcat initialized with port 8080 (http)"}
+{"@timestamp":"2026-06-12T17:09:34.3403055+05:30","level":"INFO","message":"Initializing ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:34.3413016+05:30","level":"INFO","message":"Starting service [Tomcat]"}
+{"@timestamp":"2026-06-12T17:09:34.3423034+05:30","level":"INFO","message":"Starting Servlet engine: [Apache Tomcat/11.0.22]"}
+{"@timestamp":"2026-06-12T17:09:34.3693037+05:30","level":"INFO","message":"Root WebApplicationContext: initialization completed in 756 ms"}
+{"@timestamp":"2026-06-12T17:09:34.4333031+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:09:34.4793102+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:09:34.4803073+05:30","level":"INFO","message":"HikariPool-7 - Starting..."}
+{"@timestamp":"2026-06-12T17:09:34.5523072+05:30","level":"INFO","message":"HikariPool-7 - Added connection oracle.jdbc.driver.T4CConnection@ef23736"}
+{"@timestamp":"2026-06-12T17:09:34.5533081+05:30","level":"INFO","message":"HikariPool-7 - Start completed."}
+{"@timestamp":"2026-06-12T17:09:34.5583081+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:09:34.5663089+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:09:34.5673136+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:09:34.7253103+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:09:34.9783171+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:09:35.1283159+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:09:35.2143227+05:30","level":"INFO","message":"Starting ProtocolHandler [\"http-nio-8080\"]"}
+{"@timestamp":"2026-06-12T17:09:35.2193184+05:30","level":"INFO","message":"Tomcat started on port 8080 (http) with context path '/'"}
+{"@timestamp":"2026-06-12T17:09:35.2223173+05:30","level":"INFO","message":"Started TicketSystemApplication in 1.656 seconds (process running for 896.924)"}
+{"@timestamp":"2026-06-12T17:09:35.2233198+05:30","level":"INFO","message":"Condition evaluation unchanged"}
+{"@timestamp":"2026-06-12T17:09:52.7276152+05:30","level":"INFO","message":"HV000001: Hibernate Validator 9.1.0.Final"}
+{"@timestamp":"2026-06-12T17:09:52.8816184+05:30","level":"INFO","message":"Starting TicketSystemApplicationTests using Java 17.0.10 with PID 15660 (started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:09:52.8836215+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:09:55.1376604+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:09:55.3776588+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 111 ms. Found 2 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:09:58.7987166+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:09:59.0997191+05:30","level":"INFO","message":"HHH000001: Hibernate ORM core version 7.4.1.Final"}
+{"@timestamp":"2026-06-12T17:09:59.988736+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:10:00.3217417+05:30","level":"INFO","message":"HikariPool-1 - Starting..."}
+{"@timestamp":"2026-06-12T17:10:02.2331136+05:30","level":"INFO","message":"HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@2318651f"}
+{"@timestamp":"2026-06-12T17:10:02.2351146+05:30","level":"INFO","message":"HikariPool-1 - Start completed."}
+{"@timestamp":"2026-06-12T17:10:03.0721295+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:10:03.1331292+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:10:03.1451279+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:10:05.3111689+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:10:05.7081776+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:10:06.0851784+05:30","level":"INFO","message":"Hibernate is in classpath; If applicable, HQL parser will be used."}
+{"@timestamp":"2026-06-12T17:10:08.3792306+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:10:09.5322375+05:30","level":"INFO","message":"Started TicketSystemApplicationTests in 17.972 seconds (process running for 25.735)"}
+{"@timestamp":"2026-06-12T17:10:09.6672417+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:10:09.6712414+05:30","level":"INFO","message":"HikariPool-1 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:10:09.71424+05:30","level":"INFO","message":"HikariPool-1 - Shutdown completed."}
+{"@timestamp":"2026-06-12T17:38:29.7220345+05:30","level":"INFO","message":"HV000001: Hibernate Validator 9.1.0.Final"}
+{"@timestamp":"2026-06-12T17:38:29.7580362+05:30","level":"INFO","message":"Starting TicketSystemApplicationTests using Java 17.0.10 with PID 20996 (started by prasad.malshetwar in C:\\Users\\prasad.malshetwar\\Desktop\\Prasad_Malshetwar\\javaPrac\\javaByprathmesh\\Ticket_System)"}
+{"@timestamp":"2026-06-12T17:38:29.8113807+05:30","level":"INFO","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-06-12T17:38:31.5397678+05:30","level":"INFO","message":"Bootstrapping Spring Data JPA repositories in DEFAULT mode."}
+{"@timestamp":"2026-06-12T17:38:31.6349189+05:30","level":"INFO","message":"Finished Spring Data repository scanning in 73 ms. Found 2 JPA repository interfaces."}
+{"@timestamp":"2026-06-12T17:38:33.9815861+05:30","level":"INFO","message":"HHH008540: Processing PersistenceUnitInfo [name: default]"}
+{"@timestamp":"2026-06-12T17:38:34.3147517+05:30","level":"INFO","message":"HHH000001: Hibernate ORM core version 7.4.1.Final"}
+{"@timestamp":"2026-06-12T17:38:35.3286417+05:30","level":"INFO","message":"No LoadTimeWeaver setup: ignoring JPA class transformer"}
+{"@timestamp":"2026-06-12T17:38:35.4066509+05:30","level":"INFO","message":"HikariPool-1 - Starting..."}
+{"@timestamp":"2026-06-12T17:38:36.8121719+05:30","level":"INFO","message":"HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@ce8b59e"}
+{"@timestamp":"2026-06-12T17:38:36.8151388+05:30","level":"INFO","message":"HikariPool-1 - Start completed."}
+{"@timestamp":"2026-06-12T17:38:38.9687589+05:30","level":"WARN","message":"HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)"}
+{"@timestamp":"2026-06-12T17:38:39.2055219+05:30","level":"WARN","message":"HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')"}
+{"@timestamp":"2026-06-12T17:38:39.2343574+05:30","level":"INFO","message":"HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:oracle:thin:@(DESCRIPTION=(LOAD_BALANCE=ON)(ADDRESS=(PROTOCOL=TCP)(HOST=10.10.11.111)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=FREEPDB1)))]\n\tDatabase driver: Oracle JDBC driver\n\tDatabase dialect: OracleDialect\n\tDatabase version: 23.26.1\n\tDefault catalog/schema: undefined/VASU23AI\n\tAutocommit mode: undefined/unknown\n\tIsolation level: READ_COMMITTED [default READ_COMMITTED]\n\tJDBC fetch size: 10\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown"}
+{"@timestamp":"2026-06-12T17:38:42.3462919+05:30","level":"INFO","message":"HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"}
+{"@timestamp":"2026-06-12T17:38:42.8439948+05:30","level":"INFO","message":"Initialized JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:38:43.1079544+05:30","level":"INFO","message":"Hibernate is in classpath; If applicable, HQL parser will be used."}
+{"@timestamp":"2026-06-12T17:38:46.4393882+05:30","level":"WARN","message":"spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning"}
+{"@timestamp":"2026-06-12T17:38:47.4558666+05:30","level":"INFO","message":"Started TicketSystemApplicationTests in 18.654 seconds (process running for 31.553)"}
+{"@timestamp":"2026-06-12T17:38:47.62087+05:30","level":"INFO","message":"Closing JPA EntityManagerFactory for persistence unit 'default'"}
+{"@timestamp":"2026-06-12T17:38:47.6256684+05:30","level":"INFO","message":"HikariPool-1 - Shutdown initiated..."}
+{"@timestamp":"2026-06-12T17:38:47.6486371+05:30","level":"INFO","message":"HikariPool-1 - Shutdown completed."}
